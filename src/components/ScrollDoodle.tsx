@@ -106,7 +106,7 @@ export function ScrollDoodle() {
 
           <div className="relative">
             <img
-              src="/amit-doodle.png"
+              src="/amit-doodle.webp"
               alt="Amit avatar"
               className="size-11 object-contain drop-shadow-[0_10px_20px_rgba(0,0,0,0.65)] sm:size-16"
               draggable={false}

@@ -19,8 +19,7 @@ const cloudinaryPoster = (version: number, publicId: string) =>
 export const SHOWREEL_VIDEO_URL =
   "https://res.cloudinary.com/dbhuile2b/video/upload/q_auto/v1779869824/jarvis_unt5cx.webm";
 
-export const HERO_BG_IMAGE =
-  "https://9bbqe2ddwjuwuyon.public.blob.vercel-storage.com/hero.webp";
+export const HERO_BG_IMAGE = "/amit-portrait.jpg";
 
 export const HERO_ROLES = [
   "Real to Reel",
